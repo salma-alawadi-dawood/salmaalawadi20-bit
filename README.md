@@ -23,5 +23,5 @@ Co-author on two peer-reviewed scientific publications, including:
 - **Genetics and Next Generation Sequencing for Bioinformatics** — Udemy (2 hr 49 min)
 
 ## Connect
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your preferred contact email — or delete this line to keep it private]
+- **LinkedIn:** [https://www.linkedin.com/in/salma-alawadi-dawood-228269144/]
+- **Email:** [salmaalawadi20@gmail.com]
