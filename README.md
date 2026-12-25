@@ -24,4 +24,3 @@ Co-author on two peer-reviewed scientific publications, including:
 
 ## Connect
 - **LinkedIn:** [https://www.linkedin.com/in/salma-alawadi-dawood-228269144/]
-- **Email:** [salmaalawadi20@gmail.com]
